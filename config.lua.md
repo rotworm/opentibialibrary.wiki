@@ -1,5 +1,4 @@
-# config.lua
-## The configuration file for Open Tibia Servers
+The configuration file for Open Tibia Servers
 
     datadir = "data/" 
 *Data directory location.*
